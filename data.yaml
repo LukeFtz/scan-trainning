@@ -1,0 +1,35 @@
+names:
+  - Banana
+  - Apple
+  - Orange
+  - Tomato
+  - Carrot
+  - Cucumber
+  - Potato
+  - Bread
+  - Cake
+  - Pizza
+  - Hamburger
+  - Chicken
+  - Fish
+  - Food
+  - Tin can
+  - Bottle
+  - Facial tissue holder
+  - Toilet paper
+  - Paper towel
+  - Milk
+  - Snack
+  - Plastic bag
+  - Candy
+  - Light bulb
+  - Toothbrush
+  - Soap dispenser
+  - Drinking straw
+  - Fast food
+  - Pasta
+  - Pastry
+nc: 30
+path: opt/ml/input/data/training
+train: images/train
+val: images/val
